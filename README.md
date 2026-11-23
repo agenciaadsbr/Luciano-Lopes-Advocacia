@@ -11,3 +11,8 @@ Landing page estática (HTML/CSS/JS, sem build) — ADS BR.
 Fluxo: CTA → formulário (nome + WhatsApp) → grava em `lp_leads` (site `luciano-lopes`, coluna `servico` = assunto) → `/redirect` → WhatsApp.
 
 Deploy: Vercel (projeto `lp-luciano-lopes`), sem build.
+
+## Página trabalhista
+- `trabalhista.html` (URL `/trabalhista`) — mesma estrutura do index, foco em Direito do Trabalho (site `luciano-lopes-trabalhista` no Supabase)
+- `redirect-trabalhista.html` (URL `/redirect-trabalhista`) — obrigado → WhatsApp com mensagem por assunto (rescisão, horas extras, sem carteira, acidente, gestante)
+- Imagens `assets/trabalhista-*.webp`: geradas por IA no Magnific/Freepik, com pessoas fictícias

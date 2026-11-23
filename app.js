@@ -3,11 +3,11 @@
   var C = window.LP_CONFIG || {};
   var REST = C.supabaseUrl + '/rest/v1/';
   var SITE = document.body.dataset.site || C.site;
-  var REDIRECT = 'redirect.html';
+  var REDIRECT = document.body.dataset.redirect || 'redirect.html';
   var AREA_KEY = 'll_area';
 
   // assunto escolhido em cada CTA -> rótulo gravado na coluna "servico"
-  var AREAS = {
+  var AREAS = window.LP_AREAS || {
     geral: '',
     autismo: 'BPC/LOAS para autismo',
     idoso: 'BPC/LOAS para idoso',
