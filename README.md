@@ -20,4 +20,4 @@ Deploy: Vercel (projeto `lp-luciano-lopes`), sem build.
 ## Página de família
 - `familia.html` (URL `/familia`) — mesma estrutura, foco em Direito de Família (site `luciano-lopes-familia` no Supabase)
 - `redirect-familia.html` (URL `/redirect-familia`) — obrigado → WhatsApp com mensagem por assunto (divórcio, pensão, guarda, união estável, inventário)
-- Imagens `assets/familia-*.webp`: geradas por IA no Magnific/Freepik, com pessoas fictícias
+- Imagens `assets/familia-*.webp`: `familia-divorcio` é foto licenciada do banco Freepik (id 3952639); as demais foram geradas por IA (Nano Banana 2.1, via Magnific) com pessoas fictícias, revisadas uma a uma
