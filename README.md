@@ -16,3 +16,8 @@ Deploy: Vercel (projeto `lp-luciano-lopes`), sem build.
 - `trabalhista.html` (URL `/trabalhista`) — mesma estrutura do index, foco em Direito do Trabalho (site `luciano-lopes-trabalhista` no Supabase)
 - `redirect-trabalhista.html` (URL `/redirect-trabalhista`) — obrigado → WhatsApp com mensagem por assunto (rescisão, horas extras, sem carteira, acidente, gestante)
 - Imagens `assets/trabalhista-*.webp`: geradas por IA no Magnific/Freepik, com pessoas fictícias
+
+## Página de família
+- `familia.html` (URL `/familia`) — mesma estrutura, foco em Direito de Família (site `luciano-lopes-familia` no Supabase)
+- `redirect-familia.html` (URL `/redirect-familia`) — obrigado → WhatsApp com mensagem por assunto (divórcio, pensão, guarda, união estável, inventário)
+- Imagens `assets/familia-*.webp`: geradas por IA no Magnific/Freepik, com pessoas fictícias
